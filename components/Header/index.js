@@ -1,4 +1,4 @@
-import { Popover } from "@headlessui/react";
+import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/router";
 import React, { useEffect, useState } from "react";
@@ -36,7 +36,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog, handleArchitectur
 
               <div className="flex items-center">
 
-                <Popover.Button>
+                <PopoverButton>
                   <img
                     className="h-5"
                     src={`/images/${!open
@@ -48,10 +48,10 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog, handleArchitectur
                         : "cancel-white.svg"
                       }`}
                   ></img>
-                </Popover.Button>
+                </PopoverButton>
               </div>
             </div>
-            <Popover.Panel
+            <PopoverPanel
               className="absolute right-0 z-50 w-11/12 mt-2 overflow-hidden rounded-2xl shadow-2xl"
             >
               {/* Gradient Border Effect */}
@@ -150,7 +150,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog, handleArchitectur
                   )}
                 </div>
               </div>
-            </Popover.Panel>
+            </PopoverPanel>
           </>
         )}
       </Popover>

@@ -2,12 +2,12 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    domains: [
-      "mir-s3-cdn-cf.behance.net",
-      "drive.google.com",
-      "img.itch.zone",
-      "lh3.googleusercontent.com",
-      "play-lh.googleusercontent.com",
+    remotePatterns: [
+      { protocol: "https", hostname: "mir-s3-cdn-cf.behance.net" },
+      { protocol: "https", hostname: "drive.google.com" },
+      { protocol: "https", hostname: "img.itch.zone" },
+      { protocol: "https", hostname: "lh3.googleusercontent.com" },
+      { protocol: "https", hostname: "play-lh.googleusercontent.com" },
     ],
   },
 }
